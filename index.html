@@ -120,13 +120,16 @@
 			display: flex;
 			flex-direction: column;
 			width: 550px;
+			min-width: 0;
 		}
 		.main_div {
 			vertical-align: top;
-			width: 550px; 
+			width: 550px;
+			box-sizing: border-box;
 			text-align: left;
-			padding: 0px 30px; 
+			padding: 0px 30px;
 			background-color: white;
+			overflow-wrap: break-word;
 		}
 		.main_div a { 
 			background-color:#F0F0F0; 
@@ -210,14 +213,14 @@
 				margin-left: 0;
 			}
 			.main_div ul li {
-				margin-bottom: 15px;
+				margin-bottom: 5px;
 			}
 			.main_div a {
 				font-size: 17px;
 				width: 100%;
 				box-sizing: border-box;
-				padding: 8px 10px;
-				margin: 0 0 5px 0;
+				padding: 5px 10px;
+				margin: 0 0 2px 0;
 			}
 			.main_div a#email {
 				/* font-size: 14px; */
